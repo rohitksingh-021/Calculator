@@ -1,5 +1,21 @@
 #Here is the codes for the basic calculator using python
 
 first = input("Enter your first number : ")
-operation = input("Enter operator (+,-,/,* ) : " )
+operation = input("Enter operator (+,-,/,*,% ) : " )
 second = input("Enter your second number : ")
+
+first=int(first)
+second=int(second)
+
+if operator == "+":
+   print(first + second)
+elif operator == "-":
+   print(first - second)
+elif operator == "/":
+   print(first / second)
+elif operator == "*":
+   print(first * second)
+elif operator == "%":
+   print(first % second)
+else :
+   print(Invalid operator)
